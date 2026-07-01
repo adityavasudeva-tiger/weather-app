@@ -1,0 +1,6 @@
+{
+  "name": "Weather Forecast & Planning",
+  "description": "A minimalist weather search and 7-day forecast application with AI-powered planning recommendations and interactive trend charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
